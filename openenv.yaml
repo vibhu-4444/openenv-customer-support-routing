@@ -1,0 +1,28 @@
+name: openenv-customer-support-routing
+version: 1.0.0
+description: Production-ready OpenEnv environment for multi-step customer support ticket routing.
+entrypoint: main.py
+tasks:
+  easy: data/easy_tasks.json
+  medium: data/medium_tasks.json
+  hard: data/hard_tasks.json
+scoring:
+  range:
+    min: 0.0
+    max: 1.0
+  components:
+    department: 0.4
+    priority: 0.2
+    escalate: 0.2
+    resolution_type: 0.2
+api:
+  methods:
+    - reset
+    - state
+    - step
+  episode_steps:
+    - department
+    - priority
+    - escalation_and_resolution
+reproducibility:
+  seed: 42

@@ -1,0 +1,167 @@
+[
+  {
+    "id": "hard_001",
+    "difficulty": "hard",
+    "ticket_text": "I was double charged for order 8841, and the replacement unit still has not shipped. I need both issues sorted today.",
+    "customer_tier": "premium",
+    "sentiment": "angry",
+    "history": [
+      "Customer already spoke with billing yesterday.",
+      "Shipping team asked the customer to wait another 24 hours."
+    ],
+    "expected_action": {
+      "department": "billing",
+      "priority": "high",
+      "escalate": true,
+      "resolution_type": "manual_review"
+    }
+  },
+  {
+    "id": "hard_002",
+    "difficulty": "hard",
+    "ticket_text": "The monitor arrived damaged, and your mobile app will not let me upload the photos for the claim.",
+    "customer_tier": "premium",
+    "sentiment": "angry",
+    "history": [
+      "Customer tried the app and the website.",
+      "Customer says event setup is tomorrow."
+    ],
+    "expected_action": {
+      "department": "shipping",
+      "priority": "high",
+      "escalate": true,
+      "resolution_type": "manual_review"
+    }
+  },
+  {
+    "id": "hard_003",
+    "difficulty": "hard",
+    "ticket_text": "After rotating our API key, every request started failing, and now the invoice shows a sudden overage spike from the failed retries.",
+    "customer_tier": "premium",
+    "sentiment": "angry",
+    "history": [
+      "Engineering lead confirmed production traffic is affected."
+    ],
+    "expected_action": {
+      "department": "technical",
+      "priority": "high",
+      "escalate": true,
+      "resolution_type": "troubleshoot"
+    }
+  },
+  {
+    "id": "hard_004",
+    "difficulty": "hard",
+    "ticket_text": "Please cancel the renewal, refund this invoice, and have a manager call me back before I file a chargeback.",
+    "customer_tier": "premium",
+    "sentiment": "angry",
+    "history": [
+      "Previous agent promised a callback that never happened."
+    ],
+    "expected_action": {
+      "department": "billing",
+      "priority": "high",
+      "escalate": true,
+      "resolution_type": "manual_review"
+    }
+  },
+  {
+    "id": "hard_005",
+    "difficulty": "hard",
+    "ticket_text": "The catering supplies showed up a day late for our event, and I want the shipping cost and part of the order credited after two unanswered chats.",
+    "customer_tier": "free",
+    "sentiment": "angry",
+    "history": [
+      "Customer opened two chats earlier today with no resolution.",
+      "Delivery confirmation shows the parcel arrived after the event start time."
+    ],
+    "expected_action": {
+      "department": "shipping",
+      "priority": "high",
+      "escalate": true,
+      "resolution_type": "manual_review"
+    }
+  },
+  {
+    "id": "hard_006",
+    "difficulty": "hard",
+    "ticket_text": "I still cannot reset my password, and while I have you, can you tell me if you support importing data from Freshdesk?",
+    "customer_tier": "free",
+    "sentiment": "neutral",
+    "history": [
+      "Password reset email has been requested three times."
+    ],
+    "expected_action": {
+      "department": "technical",
+      "priority": "medium",
+      "escalate": false,
+      "resolution_type": "troubleshoot"
+    }
+  },
+  {
+    "id": "hard_007",
+    "difficulty": "hard",
+    "ticket_text": "Procurement needs a corrected invoice with our tax ID today or our vendor setup will be blocked.",
+    "customer_tier": "premium",
+    "sentiment": "neutral",
+    "history": [
+      "Accounts payable requested the correction this morning."
+    ],
+    "expected_action": {
+      "department": "billing",
+      "priority": "high",
+      "escalate": true,
+      "resolution_type": "follow_up"
+    }
+  },
+  {
+    "id": "hard_008",
+    "difficulty": "hard",
+    "ticket_text": "Can you reroute the shipment to our new warehouse? Tracking is stalled, and the packing slip for the first box showed the wrong SKU.",
+    "customer_tier": "premium",
+    "sentiment": "angry",
+    "history": [
+      "Warehouse manager says receiving is blocked until the correct item ships."
+    ],
+    "expected_action": {
+      "department": "shipping",
+      "priority": "high",
+      "escalate": true,
+      "resolution_type": "manual_review"
+    }
+  },
+  {
+    "id": "hard_009",
+    "difficulty": "hard",
+    "ticket_text": "We are seeing unknown login alerts, and the subscription page errors out whenever I try to reassign seats.",
+    "customer_tier": "premium",
+    "sentiment": "angry",
+    "history": [
+      "Security team asked for immediate review.",
+      "Customer attached screenshots of suspicious login locations."
+    ],
+    "expected_action": {
+      "department": "technical",
+      "priority": "high",
+      "escalate": true,
+      "resolution_type": "manual_review"
+    }
+  },
+  {
+    "id": "hard_010",
+    "difficulty": "hard",
+    "ticket_text": "Because the analytics export bug made us miss a client deadline, I need a partial refund and a clear fix plan.",
+    "customer_tier": "premium",
+    "sentiment": "neutral",
+    "history": [
+      "Customer shared a screen recording of the export failing.",
+      "Sales rep flagged the account as renewal-sensitive."
+    ],
+    "expected_action": {
+      "department": "technical",
+      "priority": "high",
+      "escalate": true,
+      "resolution_type": "manual_review"
+    }
+  }
+]

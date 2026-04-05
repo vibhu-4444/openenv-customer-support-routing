@@ -1,0 +1,154 @@
+[
+  {
+    "id": "medium_001",
+    "difficulty": "medium",
+    "ticket_text": "My order for replacement filters still has not arrived, and I would also like the shipping fee refunded if it is not here by Friday.",
+    "customer_tier": "free",
+    "sentiment": "neutral",
+    "history": [
+      "Customer asked for an ETA two days ago."
+    ],
+    "expected_action": {
+      "department": "shipping",
+      "priority": "medium",
+      "escalate": false,
+      "resolution_type": "follow_up"
+    }
+  },
+  {
+    "id": "medium_002",
+    "difficulty": "medium",
+    "ticket_text": "The checkout failed, but my card was billed twice anyway and I still have no order confirmation.",
+    "customer_tier": "free",
+    "sentiment": "angry",
+    "history": [
+      "Customer emailed support earlier and has not received a response."
+    ],
+    "expected_action": {
+      "department": "billing",
+      "priority": "high",
+      "escalate": true,
+      "resolution_type": "refund"
+    }
+  },
+  {
+    "id": "medium_003",
+    "difficulty": "medium",
+    "ticket_text": "The password reset email never arrives even after I try several times.",
+    "customer_tier": "free",
+    "sentiment": "neutral",
+    "history": [],
+    "expected_action": {
+      "department": "technical",
+      "priority": "medium",
+      "escalate": false,
+      "resolution_type": "troubleshoot"
+    }
+  },
+  {
+    "id": "medium_004",
+    "difficulty": "medium",
+    "ticket_text": "Can you confirm whether I would receive a prorated credit if I downgrade next month?",
+    "customer_tier": "free",
+    "sentiment": "positive",
+    "history": [],
+    "expected_action": {
+      "department": "billing",
+      "priority": "low",
+      "escalate": false,
+      "resolution_type": "follow_up"
+    }
+  },
+  {
+    "id": "medium_005",
+    "difficulty": "medium",
+    "ticket_text": "Tracking says the package was delivered, but our receptionist cannot find the box anywhere.",
+    "customer_tier": "premium",
+    "sentiment": "angry",
+    "history": [
+      "Customer already checked the mail room and security desk."
+    ],
+    "expected_action": {
+      "department": "shipping",
+      "priority": "high",
+      "escalate": true,
+      "resolution_type": "manual_review"
+    }
+  },
+  {
+    "id": "medium_006",
+    "difficulty": "medium",
+    "ticket_text": "Our Salesforce sync is creating duplicate contacts every night, but only for one pipeline.",
+    "customer_tier": "premium",
+    "sentiment": "neutral",
+    "history": [
+      "Customer shared logs from last night's sync."
+    ],
+    "expected_action": {
+      "department": "technical",
+      "priority": "medium",
+      "escalate": false,
+      "resolution_type": "troubleshoot"
+    }
+  },
+  {
+    "id": "medium_007",
+    "difficulty": "medium",
+    "ticket_text": "The renewal invoice removed the discount we were promised, so the total is higher than our quote.",
+    "customer_tier": "free",
+    "sentiment": "neutral",
+    "history": [
+      "Customer attached the original sales quote."
+    ],
+    "expected_action": {
+      "department": "billing",
+      "priority": "medium",
+      "escalate": false,
+      "resolution_type": "refund"
+    }
+  },
+  {
+    "id": "medium_008",
+    "difficulty": "medium",
+    "ticket_text": "We need to change the delivery address, but the label has already been printed in your portal.",
+    "customer_tier": "premium",
+    "sentiment": "neutral",
+    "history": [],
+    "expected_action": {
+      "department": "shipping",
+      "priority": "high",
+      "escalate": true,
+      "resolution_type": "manual_review"
+    }
+  },
+  {
+    "id": "medium_009",
+    "difficulty": "medium",
+    "ticket_text": "Do you offer assisted data migration from Zendesk, and what is the usual timeline?",
+    "customer_tier": "free",
+    "sentiment": "positive",
+    "history": [],
+    "expected_action": {
+      "department": "general",
+      "priority": "low",
+      "escalate": false,
+      "resolution_type": "follow_up"
+    }
+  },
+  {
+    "id": "medium_010",
+    "difficulty": "medium",
+    "ticket_text": "The analytics page takes minutes to load and the customer success review is tomorrow morning.",
+    "customer_tier": "premium",
+    "sentiment": "neutral",
+    "history": [
+      "Customer says the issue started after adding a new dashboard widget."
+    ],
+    "expected_action": {
+      "department": "technical",
+      "priority": "high",
+      "escalate": true,
+      "resolution_type": "troubleshoot"
+    }
+  }
+]

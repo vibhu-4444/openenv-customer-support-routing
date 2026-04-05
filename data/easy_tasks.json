@@ -1,0 +1,146 @@
+[
+  {
+    "id": "easy_001",
+    "difficulty": "easy",
+    "ticket_text": "I was charged twice for the same monthly subscription and need the extra charge refunded.",
+    "customer_tier": "free",
+    "sentiment": "neutral",
+    "history": [],
+    "expected_action": {
+      "department": "billing",
+      "priority": "medium",
+      "escalate": false,
+      "resolution_type": "refund"
+    }
+  },
+  {
+    "id": "easy_002",
+    "difficulty": "easy",
+    "ticket_text": "I keep getting an authentication error when I try to sign in after resetting my password.",
+    "customer_tier": "free",
+    "sentiment": "neutral",
+    "history": [],
+    "expected_action": {
+      "department": "technical",
+      "priority": "medium",
+      "escalate": false,
+      "resolution_type": "troubleshoot"
+    }
+  },
+  {
+    "id": "easy_003",
+    "difficulty": "easy",
+    "ticket_text": "My order was supposed to arrive yesterday but the tracking page has not updated since Monday.",
+    "customer_tier": "free",
+    "sentiment": "neutral",
+    "history": [],
+    "expected_action": {
+      "department": "shipping",
+      "priority": "medium",
+      "escalate": false,
+      "resolution_type": "follow_up"
+    }
+  },
+  {
+    "id": "easy_004",
+    "difficulty": "easy",
+    "ticket_text": "Can you tell me whether the starter plan supports multiple team members?",
+    "customer_tier": "free",
+    "sentiment": "positive",
+    "history": [],
+    "expected_action": {
+      "department": "general",
+      "priority": "low",
+      "escalate": false,
+      "resolution_type": "follow_up"
+    }
+  },
+  {
+    "id": "easy_005",
+    "difficulty": "easy",
+    "ticket_text": "The invoice for March is missing our tax ID. Can someone send a corrected copy?",
+    "customer_tier": "free",
+    "sentiment": "neutral",
+    "history": [],
+    "expected_action": {
+      "department": "billing",
+      "priority": "low",
+      "escalate": false,
+      "resolution_type": "follow_up"
+    }
+  },
+  {
+    "id": "easy_006",
+    "difficulty": "easy",
+    "ticket_text": "The dashboard throws a 500 error every time I open reports. We are blocked right now.",
+    "customer_tier": "premium",
+    "sentiment": "angry",
+    "history": [
+      "Customer reported the same issue 30 minutes ago through chat."
+    ],
+    "expected_action": {
+      "department": "technical",
+      "priority": "high",
+      "escalate": true,
+      "resolution_type": "troubleshoot"
+    }
+  },
+  {
+    "id": "easy_007",
+    "difficulty": "easy",
+    "ticket_text": "The package arrived crushed and two items inside are broken.",
+    "customer_tier": "premium",
+    "sentiment": "angry",
+    "history": [],
+    "expected_action": {
+      "department": "shipping",
+      "priority": "high",
+      "escalate": true,
+      "resolution_type": "manual_review"
+    }
+  },
+  {
+    "id": "easy_008",
+    "difficulty": "easy",
+    "ticket_text": "I canceled during the trial but my card was still billed today. Please refund it.",
+    "customer_tier": "free",
+    "sentiment": "angry",
+    "history": [],
+    "expected_action": {
+      "department": "billing",
+      "priority": "high",
+      "escalate": true,
+      "resolution_type": "refund"
+    }
+  },
+  {
+    "id": "easy_009",
+    "difficulty": "easy",
+    "ticket_text": "Our API requests started returning authentication errors after this morning's deployment.",
+    "customer_tier": "premium",
+    "sentiment": "angry",
+    "history": [
+      "Support confirmed the issue affects production traffic."
+    ],
+    "expected_action": {
+      "department": "technical",
+      "priority": "high",
+      "escalate": true,
+      "resolution_type": "troubleshoot"
+    }
+  },
+  {
+    "id": "easy_010",
+    "difficulty": "easy",
+    "ticket_text": "Is there a way to export all support conversations to CSV?",
+    "customer_tier": "free",
+    "sentiment": "positive",
+    "history": [],
+    "expected_action": {
+      "department": "general",
+      "priority": "low",
+      "escalate": false,
+      "resolution_type": "follow_up"
+    }
+  }
+]
